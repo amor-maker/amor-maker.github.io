@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://nuh.dpdns.org</id>
+    <title>📒</title>
+    <updated>2026-12-06T06:04:39.511Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://nuh.dpdns.org"/>
+    <link rel="self" href="https://nuh.dpdns.org/atom.xml"/>
+    <subtitle>欢迎来到羊小窝，灵光一闪小天地！</subtitle>
+    <logo>https://nuh.dpdns.org/images/avatar.png</logo>
+    <icon>https://nuh.dpdns.org/favicon.ico</icon>
+    <rights>All rights reserved 2026, 📒</rights>
+    <entry>
+        <title type="html"><![CDATA[卫星轨道笔记：GEO 与 IGSO 的区别]]></title>
+        <id>https://nuh.dpdns.org/post/geo-igso-notebook/</id>
+        <link href="https://nuh.dpdns.org/post/geo-igso-notebook/">
+        </link>
+        <updated>2026-11-27T01:30:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>同步卫星不一定都停在赤道上空。GEO 看起来固定不动，IGSO 则会在地面画出一个「8」字。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>同步卫星不一定都停在赤道上空。GEO 看起来固定不动，IGSO 则会在地面画出一个「8」字。</p>
+<!-- more -->
+<h2 id="先记住共同点">先记住共同点</h2>
+<p>两类卫星的轨道高度都约为 <strong>35786 千米</strong>，绕地周期都约为 <strong>23 小时 56 分 4 秒</strong>，轨道圆心都必须是地心。</p>
+<h2 id="区别在轨道倾角">区别在轨道倾角</h2>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>轨道倾角</th>
+<th>地面看到的现象</th>
+<th>常见用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GEO 地球静止轨道</td>
+<td>0°，位于赤道面</td>
+<td>固定在天空一点</td>
+<td>电视直播、通信、静止气象</td>
+</tr>
+<tr>
+<td>IGSO 倾斜地球同步轨道</td>
+<td>不为 0°</td>
+<td>星下点每天走 8 字形</td>
+<td>区域导航与信号增强</td>
+</tr>
+</tbody>
+</table>
+<p>北斗三号的 IGSO 卫星是常见例子。轨道倾斜以后，卫星会南北往返，能够更长时间服务我国及北半球区域，但它并不会一直悬停在某个城市正上方。</p>
+<h2 id="一句话记忆">一句话记忆</h2>
+<p><strong>GEO 是赤道上的定点，IGSO 是倾斜轨道上的 8 字。</strong></p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[把灵感留在纸上：我的三步笔记法]]></title>
+        <id>https://nuh.dpdns.org/post/notebook-method/</id>
+        <link href="https://nuh.dpdns.org/post/notebook-method/">
+        </link>
+        <updated>2026-11-27T01:20:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>笔记不是把看过的内容重新抄一遍，而是给未来的自己留下一条能够找回思路的线。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>笔记不是把看过的内容重新抄一遍，而是给未来的自己留下一条能够找回思路的线。</p>
+<!-- more -->
+<h2 id="第一步先记问题">第一步：先记问题</h2>
+<p>开始记录前，先写下「我想弄懂什么」。问题越具体，后面的资料就越容易取舍。</p>
+<p>例如，不写「卫星轨道」，而写「为什么静止卫星只能停在赤道上空」。读完资料以后，也知道该回到哪里检查答案。</p>
+<h2 id="第二步只留三个要点">第二步：只留三个要点</h2>
+<p>一段资料看完，合上页面，凭理解写下三个要点。想不起来的地方，往往就是还没有真正理解的地方。</p>
+<ol>
+<li>一句自己的解释</li>
+<li>一个具体例子</li>
+<li>一个仍然没弄明白的问题</li>
+</ol>
+<h2 id="第三步留一块空白">第三步：留一块空白</h2>
+<p>笔记右侧故意空出一块，用来补充新的例子、画小图，或者写下与旧知识不同的意见。</p>
+<blockquote>
+<p>好笔记不是一次写满的，而是愿意给下一次思考留位置。</p>
+</blockquote>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[欢迎来到我的活页笔记本]]></title>
+        <id>https://nuh.dpdns.org/post/notebook-welcome/</id>
+        <link href="https://nuh.dpdns.org/post/notebook-welcome/">
+        </link>
+        <updated>2026-11-27T01:10:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>这里记录学习、生活和突然冒出来的灵感。纸张会旧，写下来的想法不会。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>这里记录学习、生活和突然冒出来的灵感。纸张会旧，写下来的想法不会。</p>
+<!-- more -->
+<h2 id="为什么做成笔记本">为什么做成笔记本</h2>
+<p>我一直喜欢翻开活页本时的感觉：横线让文字有了节奏，纸孔让每一页都有了位置，旁边的空白则留给后来补充的想法。</p>
+<p>所以这个小站没有做成规规矩矩的文章列表，而是保留了纸张、手写标题、日期编号和不那么笔直的边框。希望每一次打开，都像翻开新的一页。</p>
+<h2 id="这里会写什么">这里会写什么</h2>
+<ul>
+<li>学习过程中值得留下的知识卡片</li>
+<li>偶尔读到的一句话和一点感想</li>
+<li>无线电、卫星与生活里的小观察</li>
+<li>做完一件事情之后的简短复盘</li>
+</ul>
+<p>不用等一篇完美的长文，先把真实的一小段写下来就好。</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黄金配置框架：家庭资产里该放多少黄金]]></title>
+        <id>https://nuh.dpdns.org/post/gold-allocation-framework/</id>
+        <link href="https://nuh.dpdns.org/post/gold-allocation-framework/">
+        </link>
+        <updated>2026-11-24T01:30:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>金价屡创新高之后，问&quot;现在还能不能买黄金&quot;的人多了起来。我的回答始终是：<strong>别问涨跌，先问仓位</strong>。黄金在家庭资产里的角色不是进攻，而是&quot;保险丝&quot;——它不产生现金流，却在货币贬值、地缘冲突、股债双杀的时刻替整个组合挡风。下面这套框架，是我给自己和身边朋友反复用过的配置思路。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>金价屡创新高之后，问&quot;现在还能不能买黄金&quot;的人多了起来。我的回答始终是：<strong>别问涨跌，先问仓位</strong>。黄金在家庭资产里的角色不是进攻，而是&quot;保险丝&quot;——它不产生现金流，却在货币贬值、地缘冲突、股债双杀的时刻替整个组合挡风。下面这套框架，是我给自己和身边朋友反复用过的配置思路。</p>
+<!-- more -->
+<h2 id="先定角色黄金是保险不是引擎">先定角色：黄金是保险，不是引擎</h2>
+<p>把家庭资产想象成一张桌子：股票和基金负责增长，存款和债券负责稳定，黄金负责在极端情况下不让桌子翻掉。保险丝的粗细与&quot;家里电路多容易过载&quot;有关，与&quot;保险丝自己会不会升值&quot;无关。想清楚这一点，就不会追高杀跌。</p>
+<h2 id="配置比例515-的区间法则">配置比例：5%–15% 的区间法则</h2>
+<table>
+<thead>
+<tr>
+<th>家庭类型</th>
+<th>建议黄金占比</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>收入稳定、负债低</td>
+<td>5% 左右</td>
+<td>象征性对冲，主要靠股债</td>
+</tr>
+<tr>
+<td>收入波动大或自营</td>
+<td>8%–10%</td>
+<td>现金流缓冲的一部分</td>
+</tr>
+<tr>
+<td>临近退休、厌恶回撤</td>
+<td>10%–15%</td>
+<td>与存款、国债构成防御层</td>
+</tr>
+<tr>
+<td>已有大量房产等硬资产</td>
+<td>5% 以下</td>
+<td>避免不动产+黄金双重集中</td>
+</tr>
+</tbody>
+</table>
+<p>区间内取值看两点：<strong>未来三年是否有大额刚性支出</strong>（有则取下限），<strong>对通胀与汇率的担忧程度</strong>（高则取上限）。超过 15% 通常意味着组合失去了增长引擎，不建议。</p>
+<h2 id="工具选择从最-boring-的开始">工具选择：从最&quot; boring &quot;的开始</h2>
+<ol>
+<li><strong>黄金 ETF / 积存金</strong>：门槛低、流动性好、点差小，适合定投和区间再平衡，是框架的主力工具。</li>
+<li><strong>银行投资金条</strong>：适合&quot;拿在手里的安全感&quot;需求，但要算清回购价差与保管成本。</li>
+<li><strong>首饰金</strong>：消费而非投资，工费溢价高，不计入配置仓位。</li>
+</ol>
+<figure data-type="image" tabindex="1"><img src="https://cnappimg.chinadaily.com.cn/images/202304/18/643e9721a31008fa50c757ae_w500.jpeg" alt="金店展示的贺岁投资金条" loading="lazy"></figure>
+<h2 id="执行纪律再平衡比择时重要">执行纪律：再平衡比择时重要</h2>
+<p>给自己定一条机械规则：<strong>每年固定日期检查一次，黄金市值占比偏离目标区间上下限超过 2 个百分点，就买卖回到中枢</strong>。2024–2026 年这轮上涨中，正是这条规则让朋友在高位自动减了仓——不是他预测到了顶，是框架替他做了决定。</p>
+<h2 id="一个完整的示例组合">一个完整的示例组合</h2>
+<p>以 100 万元金融资产、临近退休的家庭为例：</p>
+<table>
+<thead>
+<tr>
+<th>资产</th>
+<th>金额</th>
+<th>占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>存款与货币基金</td>
+<td>30 万</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>国债与高等级债基</td>
+<td>35 万</td>
+<td>35%</td>
+</tr>
+<tr>
+<td>宽基指数基金</td>
+<td>20 万</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>黄金（ETF+少量金条）</td>
+<td>12 万</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>机动现金</td>
+<td>3 万</td>
+<td>3%</td>
+</tr>
+</tbody>
+</table>
+<figure data-type="image" tabindex="2"><img src="http://cds.chinadaily.com.cn/dams/capital/image/202304/18/643e96b7e4b030573a5cb71a.png" alt="全球央行净购金量图表：配置是长期纪律" loading="lazy"></figure>
+<h2 id="结语">结语</h2>
+<p>黄金不会给你分红，也不会给你惊喜，它的工作是在最坏的日子里让其他资产的压力小一点。<strong>先定比例、再选工具、机械再平衡</strong>——把这三步写下来贴在电脑边，比任何一篇金价预测都值钱。</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 版国家基本公共卫生服务：14 项内容全解读]]></title>
+        <id>https://nuh.dpdns.org/post/public-health-services-2026/</id>
+        <link href="https://nuh.dpdns.org/post/public-health-services-2026/">
+        </link>
+        <updated>2026-11-24T01:20:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>很多人不知道，有一笔国家出的钱，年年都在为每个中国人买单——<strong>基本公共卫生服务经费</strong>。2026 年人均补助标准继续提高至 <strong>99 元</strong>，服务内容稳定为 <strong>14 项</strong>，全部由社区卫生服务中心（站）、乡镇卫生院和村卫生室免费提供。这篇把 14 项一次讲清楚，也讲讲基层医务人员怎么把它们落到实处。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>很多人不知道，有一笔国家出的钱，年年都在为每个中国人买单——<strong>基本公共卫生服务经费</strong>。2026 年人均补助标准继续提高至 <strong>99 元</strong>，服务内容稳定为 <strong>14 项</strong>，全部由社区卫生服务中心（站）、乡镇卫生院和村卫生室免费提供。这篇把 14 项一次讲清楚，也讲讲基层医务人员怎么把它们落到实处。</p>
+<!-- more -->
+<h2 id="14-项服务一览">14 项服务一览</h2>
+<table>
+<thead>
+<tr>
+<th>序号</th>
+<th>项目</th>
+<th>主要服务对象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>居民健康档案管理</td>
+<td>辖区常住居民</td>
+</tr>
+<tr>
+<td>2</td>
+<td>健康教育</td>
+<td>辖区居民</td>
+</tr>
+<tr>
+<td>3</td>
+<td>预防接种</td>
+<td>0–6 岁儿童等重点人群</td>
+</tr>
+<tr>
+<td>4</td>
+<td>0–6 岁儿童健康管理</td>
+<td>0–6 岁儿童</td>
+</tr>
+<tr>
+<td>5</td>
+<td>孕产妇健康管理</td>
+<td>孕产妇</td>
+</tr>
+<tr>
+<td>6</td>
+<td>老年人健康管理</td>
+<td>65 岁及以上老年人</td>
+</tr>
+<tr>
+<td>7</td>
+<td>慢性病患者健康管理（高血压）</td>
+<td>原发性高血压患者</td>
+</tr>
+<tr>
+<td>8</td>
+<td>慢性病患者健康管理（2 型糖尿病）</td>
+<td>2 型糖尿病患者</td>
+</tr>
+<tr>
+<td>9</td>
+<td>严重精神障碍患者管理</td>
+<td>诊断明确的患者</td>
+</tr>
+<tr>
+<td>10</td>
+<td>肺结核患者健康管理</td>
+<td>确诊肺结核患者</td>
+</tr>
+<tr>
+<td>11</td>
+<td>中医药健康管理</td>
+<td>老年人及 0–36 个月儿童</td>
+</tr>
+<tr>
+<td>12</td>
+<td>传染病和突发公共卫生事件报告与处理</td>
+<td>辖区居民</td>
+</tr>
+<tr>
+<td>13</td>
+<td>卫生监督协管</td>
+<td>辖区机构与场所</td>
+</tr>
+<tr>
+<td>14</td>
+<td>家庭医生签约服务</td>
+<td>重点人群优先</td>
+</tr>
+</tbody>
+</table>
+<h2 id="老年人和慢病患者每年至少四次免费见面">老年人和慢病患者：每年至少四次&quot;免费见面&quot;</h2>
+<p>65 岁及以上老人每年可享受一次 <strong>生活方式问询、体格检查、辅助检查（血常规、尿常规、肝肾功能、空腹血糖、血脂、心电图、腹部 B 超）和健康指导</strong>。高血压、2 型糖尿病确诊患者每年至少 <strong>4 次面对面随访 + 1 次较全面体检</strong>，随访内容包括测血压/血糖、用药依从性评估和转诊建议。</p>
+<figure data-type="image" tabindex="1"><img src="https://zyj.beijing.gov.cn/zyyxw/202104/W020210419535511993434.png" alt="家庭医生团队上门为耄耋老人测量血压" loading="lazy"></figure>
+<h2 id="家庭医生签约把-14-项服务打包到人">家庭医生签约：把 14 项服务&quot;打包到人&quot;</h2>
+<p>第 14 项家庭医生签约服务是近年的抓手：签约后，居民拥有相对固定的医生团队，慢病长处方、上级医院转诊绿色通道等资源优先向签约居民倾斜。对行动不便的老人，团队还会 <strong>上门随访</strong>，把血压计和档案本带进家门。</p>
+<figure data-type="image" tabindex="2"><img src="https://zyj.beijing.gov.cn/zyyxw/202104/W020210419535512230824.png" alt="家医团队医务人员入户为老人做体格检查" loading="lazy"></figure>
+<h2 id="给基层同行的三条实操提醒">给基层同行的三条实操提醒</h2>
+<ol>
+<li><strong>随访真实性是生命线</strong>：随访记录、照片、签字三者一致，杜绝&quot;电话没打、记录先填&quot;。</li>
+<li><strong>体检空项要清零</strong>：老年人体检的 B 超和心电图最易漏项，预约时就要排进流程。</li>
+<li><strong>健康教育别只发传单</strong>：一场 20 分钟的健康讲座加现场答疑，依从性提升远胜一叠纸。</li>
+</ol>
+<h2 id="居民怎么用足这笔钱">居民怎么用足这笔钱</h2>
+<p>带上身份证或社保卡，到居住地社区卫生服务中心建立健康档案、完成一次签约，之后每年主动预约老年人体检或慢病随访即可。<strong>全部免费</strong>，不需要住院、不需要开药、也不挑户籍——常住即享。</p>
+<p>经费在涨、项目在细，基本公共卫生服务可能是普通人离&quot;国家兜底的健康管理&quot;最近的一次。别让它躺在文件里，去签个约，把它用起来。</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[从零开始：业余无线电入门的第一年]]></title>
+        <id>https://nuh.dpdns.org/post/cong-shou-ting-kai-shi-ye-yu-wu-xian-dian-ru-men-de-di-yi-nian/</id>
+        <link href="https://nuh.dpdns.org/post/cong-shou-ting-kai-shi-ye-yu-wu-xian-dian-ru-men-de-di-yi-nian/">
+        </link>
+        <updated>2026-11-24T01:10:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>一年前我还分不清短波和超短波，如今我的书架上已经摆着一台收发信机、一本写满呼号的日志本。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>一年前我还分不清短波和超短波，如今我的书架上已经摆着一台收发信机、一本写满呼号的日志本。</p>
+<!-- more -->
+<p>这篇小结写给同样想入坑的朋友： amateur radio（业余无线电，国内爱好者自称&quot;火腿&quot;）没有想象中那么高门槛，但确实有几道必须跨过的坎。</p>
+<!-- more -->
+<h2 id="第一道坎执照与操作证书">第一道坎：执照与操作证书</h2>
+<p>在国内发射无线电波必须持证。个人入门考 <strong>A 类操作证书</strong> 即可：题库公开、30 道单选、答对 25 道合格，各地无线电协会定期组织考试。拿到操作证书后，再为设备申请 <strong>电台执照与呼号</strong>（如 BG7XXX），才算合法通联。我的经验是先刷题两周，再约最近一场考试，全程花费不到一百元。</p>
+<h2 id="第二道坎第一台设备怎么选">第二道坎：第一台设备怎么选</h2>
+<p>新手常见两条路线：</p>
+<table>
+<thead>
+<tr>
+<th>路线</th>
+<th>典型设备</th>
+<th>预算</th>
+<th>适合场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>先听后发</td>
+<td>德生 PL-330 等便携短波机</td>
+<td>300 元左右</td>
+<td>熟悉频段、练耳朵</td>
+</tr>
+<tr>
+<td>直接上手</td>
+<td>国产 UV 双段手台</td>
+<td>200–400 元</td>
+<td>本地中继、车友队通联</td>
+</tr>
+<tr>
+<td>一步到位</td>
+<td>短波收发信机 + 天线调谐器</td>
+<td>3000 元起</td>
+<td>追求远距离（DX）通联</td>
+</tr>
+</tbody>
+</table>
+<p>我的顺序是&quot;先听后发&quot;：用便携机听了三个月短波广播和等幅电报（CW），确认自己真的喜欢，才入手桌面台。</p>
+<figure data-type="image" tabindex="1"><img src="https://gxj.weihai.gov.cn:8443/picture/0/6cf802a3ebf94450bd0736528ee57d36.jpg" alt="应急通信演练现场的业余无线电装备与机箱" loading="lazy"></figure>
+<h2 id="第三道坎天线比机器更重要">第三道坎：天线比机器更重要</h2>
+<p>同样的机器，接一根晾衣绳长度的偶极天线和接一根原装机载&quot;橡皮头&quot;，效果天差地别。阳台党可以从 <strong>端馈长线天线</strong> 或 <strong>窗口挂偶极</strong> 起步；有条件上楼顶再考虑八木定向天线。记住一条铁律：先测驻波再发射，驻波比超过 2.0 就停下来查馈线和接头。</p>
+<h2 id="野外通联把电台背上山">野外通联：把电台背上山</h2>
+<p>入门半年后我参加了第一次 SOTA（山顶通联）活动：背包里是一台 10W 的便携机、一节锂电池和一副可拆解的拉杆天线。在海拔一千米的山脊上，用 5W 功率联络到八百公里外的电台，那种成就感是城市里体会不到的。</p>
+<figure data-type="image" tabindex="2"><img src="https://gxj.weihai.gov.cn:8443/picture/0/1a35fe2723e144febba8fcd8a88600f2.jpg" alt="野外临时架设的短波端馈天线" loading="lazy"></figure>
+<h2 id="一年下来的三点体会">一年下来的三点体会</h2>
+<ol>
+<li><strong>日志本要勤写</strong>：日期、频率、模式、对方呼号、信号报告，五项缺一不可，日后换证升级全靠它。</li>
+<li><strong>莫尔斯电码不神秘</strong>：每天十五分钟跟抄训练，三个月就能到 15 字/分钟，CW 是低功率远距离的杀手锏。</li>
+<li><strong>守规矩比技术更重要</strong>：不占用应急频率、不超功率、不聊与业务无关的内容，ham 精神的底色是自律。</li>
+</ol>
+<p>如果你也在犹豫要不要入坑，我的回答是：先买一台三百元的收音机，听一个月短波夜间的噪声与呼号声。如果某个深夜你被一段陌生的莫尔斯电码吸引到不想睡，那你已经是火腿了。</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[夜食杂想]]></title>
+        <id>https://nuh.dpdns.org/post/hmuHdDyQnB/</id>
+        <link href="https://nuh.dpdns.org/post/hmuHdDyQnB/">
+        </link>
+        <updated>2026-10-17T16:48:43.000Z</updated>
+        <summary type="html"><![CDATA[<p>我与同学朋友离别后，独占悠长狭窄巷弄的深处而静坐。<strong>夜色如淡墨轻染</strong>，青云扰动。星闪月藏，<strong>尘世烟火画卷</strong>，缓缓拉开。</p>
+<p><strong>简陋摊位，味觉与时光的交响</strong>。喧嚣一隅，烤鱼平凡而非凡，是这嘈杂世间一抹静默的注脚，是平淡生活的一处注释。四方餐盘，生活窗口，与世界对话，向过去告别。</p>
+<p><strong>鱼</strong>，这自古以来便承载着丰富意象的生灵，在炭火的拥抱下，褪去了江河的凉意，我却，披上寒衣。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>我与同学朋友离别后，独占悠长狭窄巷弄的深处而静坐。<strong>夜色如淡墨轻染</strong>，青云扰动。星闪月藏，<strong>尘世烟火画卷</strong>，缓缓拉开。</p>
+<p><strong>简陋摊位，味觉与时光的交响</strong>。喧嚣一隅，烤鱼平凡而非凡，是这嘈杂世间一抹静默的注脚，是平淡生活的一处注释。四方餐盘，生活窗口，与世界对话，向过去告别。</p>
+<p><strong>鱼</strong>，这自古以来便承载着丰富意象的生灵，在炭火的拥抱下，褪去了江河的凉意，我却，披上寒衣。</p>
+<!-- more -->
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[幸福感不是等来的：六个可以立刻开始的日常练习]]></title>
+        <id>https://nuh.dpdns.org/post/happiness-daily-practice/</id>
+        <link href="https://nuh.dpdns.org/post/happiness-daily-practice/">
+        </link>
+        <updated>2026-09-05T01:10:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>幸福感这个词很容易被说空。它不像工资、房价、体重那样有刻度，也没法用一个数字交给别人验收。但有一件事我越来越确定：</p>
+<p>幸福感不是某个终点发下来的奖品，而是日常里被反复练习的一种能力。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>幸福感这个词很容易被说空。它不像工资、房价、体重那样有刻度，也没法用一个数字交给别人验收。但有一件事我越来越确定：</p>
+<p>幸福感不是某个终点发下来的奖品，而是日常里被反复练习的一种能力。</p>
+<!-- more -->
+<h2 id="一-先把幸福从远处拿回来">一、先把&quot;幸福&quot;从远处拿回来</h2>
+<p>我们习惯把幸福放在未来：等我换了大一点的房子，等我升了职，等我存够那笔钱。问题是，目标一旦达成，参照系立刻上移，新的&quot;还不够&quot;会准时出现。这不是意志力的问题，是人的注意力天然会追逐缺口。</p>
+<p>所以第一件事不是更努力，而是换一种计量单位：不再问&quot;我还缺什么&quot;，改问&quot;今天有什么是顺利的&quot;。这个转向听起来很小，但它决定了你每天睁开眼睛时，先看到的是证据还是债务。</p>
+<h2 id="二-六个我一直在用的练习">二、六个我一直在用的练习</h2>
+<p><strong>1. 睡前写三件具体的小事。</strong><br>
+不是&quot;今天很开心&quot;这种总结，而是&quot;楼下便利店的热豆浆很烫&quot;&quot;同事帮我带了一份文件&quot;&quot;雨停得刚好在我出门前&quot;。具体，才能被记住；被记住，才会累积成&quot;我的生活其实不错&quot;的底色。</p>
+<p><strong>2. 把注意力还给身体。</strong><br>
+焦虑的时候，人几乎全部活在脑子里。去走十分钟，感受脚掌落地；洗个热水澡；把肩膀放下来。身体先松，情绪才跟得上。这一条没有任何玄学，它只是提醒你：你不是一台只剩思考功能的机器。</p>
+<figure data-type="image" tabindex="1"><img src="https://images.pexels.com/photos/4260096/pexels-photo-4260096.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="一家人一起吃早餐" loading="lazy"></figure>
+<p><strong>3. 主动减少比较的入口。</strong><br>
+不是要你清心寡欲，而是承认一个事实：刷到的每一条&quot;别人的生活&quot;都是经过挑选的切片。你拿自己的全程去比别人的高光，输的必然是你。把那些让你反复自我怀疑的账号取关，不是逃避，是止损。</p>
+<p><strong>4. 每周留一次&quot;无用&quot;的散步。</strong><br>
+不带耳机，不设目的地，不计算步数。让脑子空转一会儿。很多想不通的事，不是靠想通的，是靠放下的。</p>
+<p><strong>5. 认真吃一顿饭。</strong><br>
+不看屏幕，不站着吞。热的东西趁热吃，喜欢的菜多夹一筷子。幸福感有很大一部分，其实长在味觉和温度里。</p>
+<p><strong>6. 给重要的人固定时间。</strong><br>
+关系不是靠&quot;有事再联系&quot;维持的。每周给父母打个电话，每月和好朋友吃一次饭，把这件事写进日程，像对待工作会议一样对待它。人是社会性动物这句话被说烂了，但它依然是真的。</p>
+<figure data-type="image" tabindex="2"><img src="https://images.pexels.com/photos/7148444/pexels-photo-7148444.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="和朋友在海边散步" loading="lazy"></figure>
+<h2 id="三-允许自己不幸福">三、允许自己不幸福</h2>
+<p>最后想说一句可能有点反直觉的话：真正的幸福感，包含&quot;允许自己此刻不幸福&quot;的部分。</p>
+<p>如果一个人要求自己必须时刻积极，那他的积极本身就是一种紧绷。难过的时候就难过，累的时候就承认累，不用急着给自己做心理建设。情绪像天气，你不需要为下雨道歉，你只需要记得带伞。</p>
+<figure data-type="image" tabindex="3"><img src="https://images.pexels.com/photos/10069881/pexels-photo-10069881.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="窗台上读书的午后" loading="lazy"></figure>
+<p>写到这里，窗外正好有太阳。今天的三件小事里，我想先记下这一件。</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[毕业后的日子：从宿舍到出租屋的第一年]]></title>
+        <id>https://nuh.dpdns.org/post/life-after-graduation/</id>
+        <link href="https://nuh.dpdns.org/post/life-after-graduation/">
+        </link>
+        <updated>2025-12-05T01:30:00.000Z</updated>
+        <summary type="html"><![CDATA[<p>毕业那天，所有人都在笑，都在拍照，都在说&quot;以后常联系&quot;。真正难的部分，是从第二天开始的。</p>
+<p>宿舍的床不再是你的，食堂的饭卡失效了，班级群慢慢沉到底部。你拖着两个箱子走进一间十几平米的出租屋，第一次意识到：从现在起，生活是要自己搭起来的。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>毕业那天，所有人都在笑，都在拍照，都在说&quot;以后常联系&quot;。真正难的部分，是从第二天开始的。</p>
+<p>宿舍的床不再是你的，食堂的饭卡失效了，班级群慢慢沉到底部。你拖着两个箱子走进一间十几平米的出租屋，第一次意识到：从现在起，生活是要自己搭起来的。</p>
+<!-- more -->
+<h2 id="一-第一笔工资到账那天我算了一晚上账">一、第一笔工资到账那天，我算了一晚上账</h2>
+<p>读书时钱是&quot;给&quot;的，工作后钱是&quot;换&quot;的。这个区别，第一次发工资时才真正体会到。</p>
+<p>房租、水电、通勤、吃饭，把数字一项项列出来，剩下的那点余额会让人清醒。不是说要多抠，而是要尽早建立一种秩序感：知道自己的钱去了哪里，才不会被生活推着走。</p>
+<p>我的建议很朴素：发工资当天先转出一笔固定的储蓄，哪怕只有五百；剩下的再花。顺序反了，就永远存不下。</p>
+<h2 id="二-通勤会拿走比你想象中更多的东西">二、通勤会拿走比你想象中更多的东西</h2>
+<p>单程一小时，一天两小时，一个月四十多个小时。这些时间不是&quot;顺便听听播客&quot;就能补回来的，它会实实在在地消耗你的精力。</p>
+<p>如果条件允许，尽量住在离公司近一点的地方，哪怕房租贵一些。省下来的时间和体力，是你晚上还能做饭、还能看书、还能好好说话的前提。</p>
+<figure data-type="image" tabindex="1"><img src="https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="办公室里讨论方案的同事" loading="lazy"></figure>
+<h2 id="三-工作上的笨拙是正常的">三、工作上的笨拙是正常的</h2>
+<p>刚入职的那半年，我几乎每天都在怀疑自己：会议听不懂，文档写不好，别人半小时做完的事我要做一下午。</p>
+<p>后来才明白，学校教的是&quot;解题&quot;，工作需要的是&quot;解决模糊的问题&quot;。这两种能力之间有一段必须靠时间填的沟。你不需要在三个月内变成熟手，你只需要每天比昨天多懂一点。</p>
+<p>有三件事值得坚持：把不懂的问题记下来，攒够一次问清楚；交付之前自己先检查一遍；答不上来的时候，诚实地说&quot;我去确认一下&quot;。</p>
+<h2 id="四-孤独是这一年的常见客">四、孤独是这一年的常见客</h2>
+<p>下班回到出租屋，屋里没有人，也没有声音。这种安静最开始让人自由，久一点就变成空。</p>
+<p>对抗孤独最有效的办法不是&quot;多社交&quot;，而是建立几个稳定的连接：每周固定给家里打电话；和两三个朋友保持真实的联系；培养一件一个人也能做得投入的事——跑步、做饭、写点东西都行。</p>
+<figure data-type="image" tabindex="2"><img src="https://images.pexels.com/photos/3791617/pexels-photo-3791617.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="搬进新公寓的年轻人" loading="lazy"></figure>
+<h2 id="五-给自己留一点不进步的时间">五、给自己留一点&quot;不进步&quot;的时间</h2>
+<p>刚毕业的人很容易陷入一种紧迫感：同龄人在考证，在跳槽，在涨薪，我不能停。</p>
+<p>但人是需要恢复的。周末睡到自然醒，看一部没营养的电影，在公园里坐一下午——这些不是浪费时间，是在给下周的自己充电。长期主义的反面不是懒惰，是耗尽。</p>
+<h2 id="六-一年之后">六、一年之后</h2>
+<p>一年后再看，我并没有变成毕业时想象的那种&quot;厉害的大人&quot;。我还是会为报销单发愁，还是会在深夜想家，还是会在被否定的时候难过很久。</p>
+<p>但有些东西确实变了：我能一个人把生活安排妥当，能在压力大的时候照顾好自己，也能在朋友需要的时候说一句&quot;我在&quot;。</p>
+<figure data-type="image" tabindex="3"><img src="https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="抛向天空的学士帽" loading="lazy"></figure>
+<p>毕业后的日子没有什么戏剧性的转折。它只是由无数个普通的早晨组成：挤地铁，打卡，改方案，买菜，做饭，洗漱，睡觉。</p>
+<p>而所谓长大，大概就是有一天你忽然发现，这些普通的早晨，你已经能稳稳地接住了。</p>
+]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[葡萄的魅力]]></title>
+        <id>https://nuh.dpdns.org/post/pu-tao-de-mei-li/</id>
+        <link href="https://nuh.dpdns.org/post/pu-tao-de-mei-li/">
+        </link>
+        <updated>2025-02-07T14:44:30.000Z</updated>
+        <summary type="html"><![CDATA[<p>葡萄，这个在世界各地广受欢迎的小果实，不仅因其美味而受到人们的喜爱，更因为它丰富的营养价值和多样的用途而备受推崇。</p>
+<p>从古至今，葡萄都是人们餐桌上的常客，无论是新鲜食用还是加工成各种产品，都展现了其独特的魅力。</p>
+]]></summary>
+        <content type="html"><![CDATA[<p>葡萄，这个在世界各地广受欢迎的小果实，不仅因其美味而受到人们的喜爱，更因为它丰富的营养价值和多样的用途而备受推崇。</p>
+<p>从古至今，葡萄都是人们餐桌上的常客，无论是新鲜食用还是加工成各种产品，都展现了其独特的魅力。</p>
+<!-- more -->
+<h2 id="历史渊源">历史渊源</h2>
+<p><font face="楷体">葡萄的栽培历史可以追溯到公元前6500年的中东地区。随着时间的推移，葡萄种植逐渐传播到了地中海沿岸及欧洲其他地区。在古代文明中，葡萄不仅是重要的食物来源，也是文化和宗教活动中不可或缺的一部分。例如，在古希腊和罗马文化中，葡萄与酒神狄俄尼索斯（Dionysus）或巴克斯（Bacchus）紧密相关，象征着丰收和庆祝。</font></p>
+<div style="position: relative; padding: 30% 45%;">
+    <!-- 外层容器添加手写边框 -->
+    <div style="
+        position: absolute;
+        top: -15px;
+        left: -15px;
+        right: -15px;
+        bottom: -15px;
+        border: 3px solid #333;
+        border-radius: 2px;
+        transform: rotate(-0.3deg);
+        z-index: 1;
+        pointer-events: none;
+        box-shadow: 2px 2px 0 rgba(0,0,0,0.1);
+    "></div>
+    <!-- 内层容器形成不规则效果 -->
+    <div style="
+        position: absolute;
+        top: -10px;
+        left: -10px;
+        right: -10px;
+        bottom: -10px;
+        border: 2px solid #555;
+        border-radius: 1px;
+        transform: rotate(0.5deg);
+        z-index: 2;
+        pointer-events: none;
+    "></div>
+    <!-- 视频播放器 -->
+    <iframe style="
+        position: absolute; 
+        width: 100%; 
+        height: 100%; 
+        left: 0; 
+        top: 0;
+        z-index: 0;
+    " 
+    src="//player.bilibili.com/player.html?isOutside=true&aid=249801580&bvid=BV1Jv411T7MA&cid=388413168&p=1&page=1&high_quality=1" 
+    scrolling="no" 
+    border="0" 
+    frameborder="no" 
+    framespacing="0" 
+    allowfullscreen="true">
+    </iframe>
+</div>
+<h2 id="营养价值">营养价值</h2>
+<p><font face="楷体">葡萄含有丰富的维生素C、维生素K以及多种矿物质如钾、钙等，对维持身体健康有着重要作用。此外，葡萄中的抗氧化剂，特别是白藜芦醇，被认为有助于预防心血管疾病和某些类型的癌症。对于追求健康生活方式的人来说，葡萄无疑是一个理想的选择。</font></p>
+<div style="position: relative; padding: 30% 45%;">
+    <iframe style="
+        position: absolute; 
+        width: 100%; 
+        height: 100%; 
+        left: 0; top: 0;" 
+        src="//www.acfun.cn/player/ac34081100" 
+        scrolling="no" 
+        border="0" 
+        frameborder="no" 
+        framespacing="0" 
+        allowfullscreen="true">
+    </iframe>
+</div>
+<h2 id="种类繁多">种类繁多</h2>
+<p><font face="楷体">世界上有数千种不同的葡萄品种，大致可以分为两大类：食用葡萄和酿酒葡萄。食用葡萄通常皮薄、籽少，口感甜美；而酿酒葡萄则皮厚、籽多，酸度较高，适合用来酿造葡萄酒。不同地区的气候条件和土壤类型也会影响葡萄的品质和风味，因此各地的葡萄都有自己独特的特点。</font></p>
+<div style="position: relative; padding: 30% 45%;">
+    <iframe style="
+        position: absolute; 
+        width: 100%; 
+        height: 100%; 
+        left: 0; top: 0;" 
+        src="//player.bilibili.com/player.html?isOutside=true&aid=750174718&bvid=BV1UC4y1M72W&cid=1379377176&p=1&high_quality=1" 
+        scrolling="no" 
+        border="0" 
+        frameborder="no" 
+        framespacing="0" 
+        allowfullscreen="true">
+    </iframe>
+</div>
+<h2 id="文化意义">文化意义</h2>
+<p><font face="楷体">除了作为食物和饮料的来源，葡萄在很多文化中还具有象征意义。在中国文化中，葡萄象征着多子多福，是吉祥的象征；而在西方，葡萄则常常与庆祝和分享联系在一起，尤其是在圣诞节和新年期间，人们会用葡萄来装饰餐桌，增添节日气氛。</font></p>
+<div style="position: relative; padding: 30% 45%;">
+    <iframe style="
+        position: absolute; 
+        width: 100%; 
+        height: 100%; 
+        left: 0; top: 0;" 
+        src="//www.acfun.cn/player/ac32972165" 
+        scrolling="no" 
+        border="0" 
+        frameborder="no" 
+        framespacing="0" 
+        allowfullscreen="true">
+    </iframe>
+</div>
+<h2 id="结语">结语</h2>
+<p><font face="楷体">无论是作为美食享受，还是作为一种文化的传承，葡萄都以其独有的方式影响着我们的生活。随着人们对健康生活方式的追求日益增长，葡萄及其制品将会继续在全球范围内发挥更加重要的作用。</font></p>
+<div style="position: relative; padding: 30% 45%;">
+    <iframe style="
+        position: absolute; 
+        width: 100%; 
+        height: 100%; 
+        left: 0; top: 0;" 
+        src="//www.acfun.cn/player/ac34171657" 
+        scrolling="no" 
+        border="0" 
+        frameborder="no" 
+        framespacing="0" 
+        allowfullscreen="true">
+    </iframe>
+</div>
+<p>希望这篇文章能够帮助您更好地了解葡萄的魅力所在。如果您想要了解更多关于葡萄的信息，请随时告诉我！</p>
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.46/build/spline-viewer.js"></script>
+<p><spline-viewer url="https://prod.spline.design/h72zUDbb7Roepqxl/scene.splinecode"></spline-viewer></p>
+]]></content>
+    </entry>
+</feed>
